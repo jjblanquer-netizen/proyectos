@@ -54,9 +54,19 @@ img{max-width:100%;display:block}
 .nav nav{display:flex;gap:4px;overflow-x:auto}
 .nav nav a{color:var(--ink2);text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap;font-size:15px}
 .nav nav a:hover{background:var(--surface);color:var(--ink)}
-@media(max-width:700px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.nav nav{width:100%;margin:0 -10px;flex-wrap:wrap;gap:0}.nav nav a{padding:8px 10px;font-size:14px}}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .18s,opacity .18s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{display:flex;flex-direction:column;padding:8px max(5vw,16px) 20px;border-top:1px solid var(--border);background:var(--bg)}
+.mnav[hidden]{display:none}
+.mnav a:not(.btn){border-radius:0;color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;padding:14px 4px;border-bottom:1px solid var(--border)}
+.mnav .btn{margin-top:16px;justify-content:center;min-height:48px}
+@media(max-width:700px){.nav nav:not(.mnav){display:none}.burger{display:flex}.navcta{display:none}}
+@media(min-width:701px){.mnav{display:none!important}}
 </style>
-<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a></div></header>
+<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a><button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button></div><nav class="mnav" id="mnav" aria-label="Menú" hidden><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a><a class="btn pri" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
 
 <style>
 .navcta{min-height:40px;padding:0 14px;font-size:14px}
@@ -289,9 +299,12 @@ details li+li{margin-top:4px}
   <div class="plist" id="plist"></div>
 </div></section>
 
-<section class="cover" id="metodo" style="--c:#FBBF24"><div class="wrap"><span class="cn">04</span><div><h2>Por qué yo</h2><p>Cómo trabajo y qué puedo aportar a tu compañía, resumido en principios y resultados.</p><div class="cf"><span class="chip">Datos primero</span><span class="chip">Crecimiento medible</span><span class="chip">IA en la operación</span></div></div></div></section>
+<section class="cover" id="metodo" style="--c:#FBBF24"><div class="wrap"><span class="cn">04</span><div><h2>Cómo soy y cómo trabajo</h2><p>Personas, método y aportación: así me gusta trabajar con equipos, clientes y otras áreas de la compañía.</p><div class="cf"><span class="chip">Trabajo en equipo</span><span class="chip">Formar y hacer crecer</span><span class="chip">Siempre aprendiendo</span></div></div></div></section>
 <section class="band"><div class="wrap">
-  <h2>Cómo trabajo</h2>
+  <h2>Cómo soy</h2>
+  <p class="lead">Lo que me mueve, más allá de los resultados.</p>
+  <div class="grid3" id="soft"></div>
+  <h2 style="margin-top:64px">Cómo trabajo</h2>
   <p class="lead">Principios aprendidos construyendo, que aplico en cualquier equipo.</p>
   <div class="grid3" id="met"></div>
 </div></section>
@@ -465,6 +478,15 @@ document.getElementById("ent").innerHTML = ENT.map(([t, d]) => `<li>${esc(t)}<sp
 document.getElementById("tools").innerHTML = TOOLS.map(([t, xs]) => `<div style="display:block"><h4>${esc(t)}</h4><div>${xs.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div></div>`).join("");
 document.getElementById("ai").innerHTML = ai.map(tile).join("");
 document.getElementById("prac").innerHTML = prac.map(tile).join("");
+const SOFT = [
+  ["users", "#60A5FA", "Colaborativo", "Me siento cómodo trabajando en equipo y construyendo con otros; los mejores resultados salen de sumar perspectivas."],
+  ["graduation-cap", "#A78BFA", "Me gusta enseñar y formar", "Disfruto compartiendo lo que sé y ayudando a otras personas a ganar autonomía, también con la IA."],
+  ["sprout", "#A3E635", "Hacer crecer a los equipos", "Mi objetivo es que cada persona del equipo crezca, asuma retos y llegue más lejos de lo que esperaba."],
+  ["handshake", "#2DD4BF", "Cercano con clientes y otras áreas", "Trabajo muy pegado a clientes, negocio, producto, IT y finanzas; escuchar a todos acelera las decisiones."],
+  ["lightbulb", "#FBBF24", "Inquietud y curiosidad", "Me mantengo al día de la última tecnología y la pruebo de verdad: por eso construyo mis propios proyectos."],
+  ["heart-handshake", "#FB7185", "Valores por delante", "Transparencia, compromiso y respeto en el trato con equipos, clientes y proveedores."],
+];
+document.getElementById("soft").innerHTML = SOFT.map(tile).join("");
 document.getElementById("met").innerHTML = met.map(tile).join("");
 document.getElementById("route").innerHTML = route.map((r, i) => `<div class="stop${i === 3 ? " on" : ""}"><i>${i + 1}</i><b>${r[0]}</b><span>${r[1]}</span></div>`).join("");
 
@@ -479,6 +501,11 @@ const render = () => {
 fil.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.k; render(); });
 render();
 
+const burger = document.getElementById("burger"), mnav = document.getElementById("mnav");
+const setMenu = open => { burger.setAttribute("aria-expanded", open); burger.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú"); mnav.hidden = !open; };
+burger.addEventListener("click", () => setMenu(mnav.hidden));
+mnav.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !mnav.hidden) { setMenu(false); burger.focus(); } });
 const links = [];
 if (CONTACT.email) links.push(`<a class="btn pri" href="mailto:${esc(CONTACT.email)}"><span>${esc(CONTACT.email)}</span><span>↗</span></a>`);
 if (CONTACT.linkedin) links.push(`<a class="btn pri" href="${esc(CONTACT.linkedin)}" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>`);
