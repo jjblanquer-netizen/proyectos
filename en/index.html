@@ -76,7 +76,7 @@ img{max-width:100%;display:block}
 .navcta{min-height:40px;padding:0 14px;font-size:14px}
 .hero h1{white-space:nowrap}
 .ph{margin:0;width:100%}
-.me{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid var(--border);box-shadow:0 24px 48px rgb(0 0 0/.28)}
+.me{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:20px;border:1px solid var(--border);box-shadow:0 24px 48px rgb(0 0 0/.28)}
 .hero h1{font-size:clamp(34px,6.2vw,80px);font-weight:800;margin-top:10px}
 .hero .who{color:var(--muted);font-weight:500}
 .hero .role{font-size:clamp(18px,2vw,22px);font-weight:600;color:var(--accent);margin-top:12px}
@@ -109,7 +109,7 @@ img{max-width:100%;display:block}
       <p class="lead">20+ years in marketing, 15 of them leading strategy, media, eCommerce, CRM and data at El Corte Inglés, IFEMA MADRID and Vodafone. As a hybrid, cross-functional profile, I am able to bridge business and technology. I lead teams, projects and business with a focus on sales, ROI, ROAS and digital transformation, and I also build digital products with AI.</p>
       <div class="cta"><a class="btn pri" href="#cv">View my CV</a><a class="btn" href="#proyectos">See my AI projects</a></div>
     </div>
-    <figure class="ph"><img class="me" src="../img/javier.webp" alt="Photo of Javier Blanquer" width="640" height="800"></figure>
+    <figure class="ph"><img class="me" src="../img/javier-foto.webp" alt="Photo of Javier Blanquer" width="720" height="720"></figure>
   </div>
   <div class="figs">
       <div style="--c:var(--accent)"><strong>20+</strong><span>years of experience, 15 leading marketing</span></div>
@@ -227,7 +227,7 @@ img{max-width:100%;display:block}
 .subh{font-size:24px;font-weight:700;margin-top:64px}
 @media(max-width:700px){.route{grid-template-columns:minmax(0,1fr);gap:18px}.route::before{left:23px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.stop{display:grid;grid-template-columns:50px minmax(0,1fr);gap:0 16px;text-align:left;align-items:center}.stop i{margin:0;grid-row:span 2}.stop span{margin:0}}
 </style>
-<section class="cover" id="ia" style="--c:#A78BFA"><div class="wrap"><span class="cn">02</span><div><h2>Marketing, MarTech and AI</h2><p>How I combine business, marketing technology and artificial intelligence: what I use, how I work with it and which platforms I build on.</p><div class="cf"><span class="chip">AI stack</span><span class="chip">Vibe coding with method</span><span class="chip">GitHub and Firebase</span></div></div></div></section>
+<section class="cover" id="ia" style="--c:#A78BFA"><div class="wrap"><span class="cn">02</span><div><h2>Marketing, MarTech and AI</h2><p>How I combine business, marketing technology and artificial intelligence: what I use, how I work with it and which platforms I build on.</p><div class="cf"><span class="chip">AI stack</span><span class="chip">Vibe coding with method</span><span class="chip">GitHub, Google Cloud and Firebase</span></div></div></div></section>
 <section class="band"><div class="wrap">
   <h2>A marketing and business profile, MarTech-savvy and AI-literate</h2>
   <p class="lead">AI is part of my day-to-day: to build products, to create content and inside the products themselves, always with method and my own judgement.</p>
@@ -240,29 +240,30 @@ img{max-width:100%;display:block}
 
 <style>
 .base{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin-top:32px}
-.big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}
+.big{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:start}
 .big+.big{margin-top:16px}
 .big h3{font-size:22px;margin-top:10px}
 .big ul{margin:0;padding-left:18px;color:var(--ink2)}
 .big li+li{margin-top:6px}
-.side{display:grid;gap:16px}
+.side{display:grid;gap:16px;align-content:start}
 @media(max-width:900px){.base{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.big{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="herramientas" style="padding-top:0"><div class="wrap">
-  <h2>GitHub and Firebase, the foundation of my projects</h2>
-  <p class="lead">The two platforms I have used most, alongside my own home infrastructure.</p>
+  <h2>GitHub, Google Cloud and Firebase, the foundation of my projects</h2>
+  <p class="lead">The three platforms I have used most, alongside my own home infrastructure.</p>
   <div class="base">
     <div>
       <div class="card big"><div><span class="ico" style="--c:var(--ink)"><i data-lucide="github"></i></span><h3>GitHub</h3></div>
         <ul><li>Repositories and version control for my projects.</li><li>GitHub Pages: PuraGuasa, the RadioGuasa station catalogue, the SplitGuasa redirect and this very website.</li><li>Lesson learned: GitHub revokes tokens pushed to public repositories.</li></ul></div>
+      <div class="card big"><div><span class="ico" style="--c:#60A5FA"><i data-lucide="cloud"></i></span><h3>Google Cloud</h3></div>
+        <ul><li>OAuth with Google Identity Services and the GA4 (data, real-time and admin), Search Console, CrUX and PageSpeed APIs.</li><li>Google Maps 3D for BiciGuasa's virtual routes.</li><li>Gemini as text and image model in the Synthetic Panel.</li><li>My own project with the Gmail API for an email triage agent.</li><li>Lesson learned: with the OAuth app in "Testing" mode tokens expire; it has to be published to production.</li></ul></div>
       <div class="card big"><div><span class="ico" style="--c:#FBBF24"><i data-lucide="flame"></i></span><h3>Firebase</h3></div>
         <ul><li>Auth with Google and email, Firestore in Madrid, Hosting with a custom domain and App Check.</li><li>Realtime Database with server time for PuraGuasa multiplayer.</li><li>Versioned security rules based on group membership.</li><li>Analytics with user consent in SplitGuasa, RadioGuasa and IPTV Guasa.</li></ul></div>
     </div>
     <div class="side">
       <div class="card tile"><div class="hd"><span class="ico" style="--c:var(--accent)"><i data-lucide="container"></i></span><h3>Docker on my own server</h3></div><p>Five self-hosted services on a NAS with Container Station.</p></div>
       <div class="card tile"><div class="hd"><span class="ico" style="--c:var(--accent)"><i data-lucide="network"></i></span><h3>Tailscale</h3></div><p>Encrypted remote access and HTTPS without opening router ports.</p></div>
-      <div class="card tile"><div class="hd"><span class="ico" style="--c:var(--accent)"><i data-lucide="cloud"></i></span><h3>Google Cloud</h3></div><p>OAuth and APIs for GA4, Search Console and Maps 3D.</p></div>
     </div>
   </div>
 </div></section>
