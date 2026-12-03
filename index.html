@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Javier Blanquer · CMO y Head of Digital</title>
+<title>Javier Blanquer · Marketing &amp; Digital</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -74,14 +74,14 @@ img{max-width:100%;display:block}
 
 <style>
 .navcta{min-height:40px;padding:0 14px;font-size:14px}
-.idn{display:flex;align-items:center;gap:clamp(16px,2.4vw,28px);margin-top:10px}
-.me{width:clamp(76px,9vw,120px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--surface);box-shadow:0 0 0 2px var(--accent)}
-.idn h1{margin-top:0}
-.hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;margin-top:6px}
+.hero h1{white-space:nowrap}
+.ph{margin:0;width:100%}
+.me{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid var(--border);box-shadow:0 24px 48px rgb(0 0 0/.28)}
+.hero h1{font-size:clamp(34px,6.2vw,80px);font-weight:800;margin-top:10px}
 .hero .who{color:var(--muted);font-weight:500}
 .hero .role{font-size:clamp(18px,2vw,22px);font-weight:600;color:var(--accent);margin-top:12px}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:end}
-.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:center}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:48px}
 .figs div{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px}
 .figs strong{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:800;line-height:1.1;color:var(--c);white-space:nowrap}
 .figs span{font-size:14px;color:var(--ink2)}
@@ -95,7 +95,8 @@ img{max-width:100%;display:block}
 .logos .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 36px}
 .logos small{color:var(--muted);font-size:14px;margin-right:8px}
 .logos b{font-size:clamp(17px,1.8vw,22px);font-weight:800;letter-spacing:-.01em;color:var(--ink2);white-space:nowrap}
-@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr) 240px;gap:32px}}
+@media(max-width:720px){.hero .top{grid-template-columns:minmax(0,1fr)}.ph{order:-1;width:min(62%,240px)}.figs{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px}}
 @media(max-width:640px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.navcta{display:none}}
 @media(max-width:600px){.stage{aspect-ratio:16/12}.stage .s1{left:0;width:100%;top:0;bottom:auto}.stage .s2{left:4%;width:30%;bottom:0}.stage .s3{right:4%;width:30%;bottom:0}}
 </style>
@@ -103,18 +104,19 @@ img{max-width:100%;display:block}
   <div class="top">
     <div>
       <p class="who">Madrid · Marketing, eCommerce, datos e IA</p>
-      <div class="idn"><img class="me" src="img/javier.webp" alt="Foto de Javier Blanquer" width="320" height="320"><h1>Javier Blanquer</h1></div>
+      <h1>Javier Blanquer</h1>
       <p class="role">CMO · Digital · Growth &amp; Performance · MarTech, eCommerce y Customer Experience</p>
       <p class="lead">Más de 20 años en marketing y 15 liderando estrategia, medios, eCommerce, CRM y datos en El Corte Inglés, IFEMA MADRID y Vodafone. Siendo un perfil híbrido y transversal, tengo la capacidad de hacer puente entre negocio y tecnología. Dirijo equipos, proyectos y negocio con foco en ventas, ROI, ROAS y transformación digital, y además construyo producto digital con IA.</p>
       <div class="cta"><a class="btn pri" href="#cv">Ver mi CV</a><a class="btn" href="#proyectos">Ver proyectos con IA</a></div>
     </div>
-    <div class="figs">
+    <figure class="ph"><img class="me" src="img/javier.webp" alt="Foto de Javier Blanquer" width="640" height="800"></figure>
+  </div>
+  <div class="figs">
       <div style="--c:var(--accent)"><strong>20+</strong><span>años de trayectoria, 15 liderando marketing</span></div>
       <div style="--c:#2DD4BF"><strong>+400 %</strong><span>tráfico digital en IFEMA MADRID</span></div>
       <div style="--c:#FBBF24"><strong>6 M€</strong><span>de presupuesto anual en Vodafone</span></div>
       <div style="--c:#A78BFA"><strong>11</strong><span>proyectos construidos con IA en 2026</span></div>
     </div>
-  </div>
 </div></section>
 <div class="logos"><div class="wrap"><small>Trayectoria en</small><b>El Corte Inglés</b><b>IFEMA MADRID</b><b>Vodafone</b><b>ONO</b><b>Auna</b><b>Vía Digital</b></div></div>
 
@@ -149,7 +151,7 @@ img{max-width:100%;display:block}
     <div style="--c:#2DD4BF"><strong>50+ marcas</strong><span>como Fitur, ARCO o Fruit Attraction, con un equipo de 25 personas</span></div>
     <div style="--c:#FB7185"><strong>+6 M€</strong><span>de presupuesto anual en captación digital en Vodafone</span></div>
     <div style="--c:#A78BFA"><strong>3 eCommerce</strong><span>El Corte Inglés, Sfera y Supermercados, en España y Portugal</span></div>
-    <div style="--c:#A3E635"><strong>Mejor blog 2019</strong><span>Viaja por libre, medio de viajes que cofundé en 2012</span></div>
+    <div style="--c:#A3E635"><strong>Mejor blog 2019</strong><span>Viaja por libre, con más de 500K visitas orgánicas mensuales</span></div>
   </div>
 </div></section>
 
