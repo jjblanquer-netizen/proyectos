@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Javier Blanquer · CMO y Head of Digital</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0B1523">
 <meta name="description" content="Javier Blanquer, CMO y Head of Digital en Madrid: más de 20 años en marketing, MarTech, eCommerce, CRM y datos en El Corte Inglés, IFEMA MADRID y Vodafone, y once proyectos construidos con IA.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -51,7 +56,7 @@ img{max-width:100%;display:block}
 .nav nav a:hover{background:var(--surface);color:var(--ink)}
 @media(max-width:700px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.nav nav{width:100%;margin:0 -10px;flex-wrap:wrap;gap:0}.nav nav a{padding:8px 10px;font-size:14px}}
 </style>
-<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#proyectos">Proyectos</a><a href="#ia">IA</a><a href="#contacto">Contacto</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a></div></header>
+<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a></div></header>
 
 <style>
 .navcta{min-height:40px;padding:0 14px;font-size:14px}
@@ -118,7 +123,7 @@ img{max-width:100%;display:block}
 @media(max-width:480px){.str,.wins{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="perfil"><div class="wrap">
-  <h2>Un perfil de negocio que entiende la tecnología porque la construye</h2>
+  <h2>Resumen profesional</h2>
   <div class="about">
     <div class="card">
       <p>Profesional de marketing con más de 20 años de trayectoria y 15 liderando estrategias de marketing, MarTech, medios y performance 360, eCommerce, CRM, datos, experiencia de cliente y producto digital en organizaciones B2C y B2B.</p>
@@ -160,16 +165,38 @@ img{max-width:100%;display:block}
 @media(max-width:900px){.cvgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px}.tools{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="cv" style="background:var(--surface);border-block:1px solid var(--border)"><div class="wrap">
-  <h2>Currículum</h2>
-  <p class="lead">Experiencia, formación y herramientas. Para referencias o el CV completo en PDF, escríbeme por LinkedIn.</p>
+<style>
+.cover{padding:clamp(56px,8vw,112px) max(5vw,16px);background:color-mix(in srgb,var(--c) 13%,var(--bg));border-block:1px solid color-mix(in srgb,var(--c) 35%,var(--border))}
+.cover .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 40px;align-items:end}
+.cn{font-size:clamp(72px,11vw,150px);font-weight:800;line-height:.85;letter-spacing:-.04em;color:var(--c)}
+.cover h2{font-size:clamp(34px,5vw,60px)}
+.cover p{color:var(--ink2);font-size:clamp(17px,1.6vw,20px);margin-top:12px;max-width:62ch}
+.cf{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cf .chip{font-size:14px;padding:5px 12px;border-color:color-mix(in srgb,var(--c) 45%,var(--border))}
+@media(max-width:640px){.cover .wrap{grid-template-columns:minmax(0,1fr)}}
+.more{margin-top:12px}
+.more summary{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:var(--link);font-weight:600;cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:6px;border:1px solid var(--border);font-weight:700}
+.more[open] summary::before{content:"–"}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.keys .chip{color:var(--ink);font-weight:600}
+.cvall{margin-top:16px}
+.cvall>summary{justify-content:center;width:100%;min-height:52px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+</style>
+<section class="cover" id="cv" style="--c:#429BFF"><div class="wrap"><span class="cn">01</span><div><h2>Trayectoria profesional</h2><p>Más de 20 años en marketing, eCommerce, CRM y datos, los últimos 15 liderando equipos, presupuestos y estrategia en grandes compañías.</p><div class="cf"><span class="chip">El Corte Inglés</span><span class="chip">IFEMA MADRID</span><span class="chip">Vodafone</span><span class="chip">ONO</span><span class="chip">Auna</span><span class="chip">Vía Digital</span></div></div></div></section>
+<section class="band"><div class="wrap">
+  <h2>Experiencia</h2>
+  <p class="lead">El resumen de cada etapa; despliega para ver funciones y logros. Para referencias o el CV en PDF, escríbeme por LinkedIn.</p>
   <div class="tl" id="jobs"></div>
+  <details class="more cvall"><summary>Formación, emprendimiento, idiomas y herramientas</summary>
   <div class="cvgrid">
     <div class="card"><h3>Formación</h3><ul id="edu"></ul></div>
     <div class="card"><h3>Emprendimiento</h3><ul id="ent"></ul></div>
     <div class="card"><h3>Idiomas</h3><ul><li>Español<span>Nativo</span></li><li>Inglés<span>B2 hablado y escrito</span></li></ul></div>
   </div>
   <div class="card" style="margin-top:16px"><h3 style="font-size:18px">Competencias y herramientas</h3><div class="tools" id="tools"></div></div>
+  </details>
 </div></section>
 
 <style>
@@ -187,9 +214,10 @@ img{max-width:100%;display:block}
 .subh{font-size:24px;font-weight:700;margin-top:64px}
 @media(max-width:700px){.route{grid-template-columns:minmax(0,1fr);gap:18px}.route::before{left:23px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.stop{display:grid;grid-template-columns:50px minmax(0,1fr);gap:0 16px;text-align:left;align-items:center}.stop i{margin:0;grid-row:span 2}.stop span{margin:0}}
 </style>
-<section class="band" id="ia" style="background:var(--surface);border-block:1px solid var(--border)"><div class="wrap">
-  <h2>Cómo construyo con IA</h2>
-  <p class="lead">Uso la IA para construir producto, crear contenido y dentro de los propios productos, siempre con método y criterio propio.</p>
+<section class="cover" id="ia" style="--c:#A78BFA"><div class="wrap"><span class="cn">02</span><div><h2>Marketing, MarTech e IA</h2><p>Cómo combino negocio, tecnología de marketing e inteligencia artificial: qué uso, cómo trabajo con ella y sobre qué plataformas construyo.</p><div class="cf"><span class="chip">Stack de IA</span><span class="chip">Vibe coding con método</span><span class="chip">GitHub y Firebase</span></div></div></div></section>
+<section class="band"><div class="wrap">
+  <h2>Un perfil de marketing y negocio, MarTech y con conocimiento de IA</h2>
+  <p class="lead">La IA forma parte de mi día a día: para construir producto, crear contenido y dentro de los propios productos, siempre con método y criterio propio.</p>
   <div class="grid3" id="ai"></div>
   <h3 class="subh">Vibe coding, con método</h3>
   <p class="lead">La IA escribe el código; el problema, el criterio y la validación los pongo yo.</p>
@@ -208,7 +236,7 @@ img{max-width:100%;display:block}
 @media(max-width:900px){.base{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.big{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="herramientas"><div class="wrap">
+<section class="band" id="herramientas" style="padding-top:0"><div class="wrap">
   <h2>GitHub y Firebase, la base de mis proyectos</h2>
   <p class="lead">Las dos plataformas que más he usado, junto a mi infraestructura propia en casa.</p>
   <div class="base">
@@ -253,14 +281,16 @@ details li+li{margin-top:4px}
 .go{font-weight:600}
 @media(max-width:900px){.plist{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="proyectos" style="background:var(--surface);border-block:1px solid var(--border)"><div class="wrap">
+<section class="cover" id="proyectos" style="--c:#2DD4BF"><div class="wrap"><span class="cn">03</span><div><h2>Proyectos construidos con IA</h2><p>Once proyectos reales en 2026, de la idea al producto funcionando: herramientas de marketing, productos con modelo de negocio, apps Android y hardware.</p><div class="cf"><span class="chip">Marketing, datos e IA</span><span class="chip">Producto y negocio</span><span class="chip">Apps Android</span><span class="chip">Hardware e IoT</span></div></div></div></section>
+<section class="band"><div class="wrap">
   <h2>Once proyectos, cuatro áreas</h2>
-  <p class="lead">Cada uno con su reto, lo que construí y lo que aprendí. El estado es el real a diciembre de 2026.</p>
+  <p class="lead">Cada uno con su reto y lo que aprendí; despliega para ver lo que construí. El estado es el real a diciembre de 2026.</p>
   <div class="filters" role="group" aria-label="Filtrar por área" id="filters"></div>
   <div class="plist" id="plist"></div>
 </div></section>
 
-<section class="band" id="metodo"><div class="wrap">
+<section class="cover" id="metodo" style="--c:#FBBF24"><div class="wrap"><span class="cn">04</span><div><h2>Por qué yo</h2><p>Cómo trabajo y qué puedo aportar a tu compañía, resumido en principios y resultados.</p><div class="cf"><span class="chip">Datos primero</span><span class="chip">Crecimiento medible</span><span class="chip">IA en la operación</span></div></div></div></section>
+<section class="band"><div class="wrap">
   <h2>Cómo trabajo</h2>
   <p class="lead">Principios aprendidos construyendo, que aplico en cualquier equipo.</p>
   <div class="grid3" id="met"></div>
@@ -272,7 +302,7 @@ details li+li{margin-top:4px}
 .quote{margin-top:40px;text-align:center;font-size:clamp(22px,3vw,32px);font-weight:700;letter-spacing:-.01em}
 .quote+p{text-align:center;color:var(--ink2);margin-top:8px}
 </style>
-<section class="band" style="background:var(--surface);border-block:1px solid var(--border)"><div class="wrap">
+<section class="band" style="padding-top:0"><div class="wrap">
   <h2>Qué puedo aportar a tu compañía</h2>
   <p class="lead">Un líder de marketing con resultados de negocio que, además, entiende la tecnología porque la construye.</p>
   <div class="grid3">
@@ -293,7 +323,7 @@ footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;border-top:1
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="contacto"><div class="wrap contact">
+<section class="band" id="contacto" style="background:var(--surface);border-block:1px solid var(--border)"><div class="wrap contact">
   <div><h2>¿Hablamos?</h2><p class="lead">¿Quieres conocer mis proyectos?</p></div>
   <div class="links" id="links"></div>
 </div></section>
@@ -414,11 +444,11 @@ const STR = [
   ["sparkles", "#A78BFA", "IA aplicada", "Casos de IA generativa y LLM en empresa, y apps propias con IA."],
 ];
 const JOBS = [
-  { when: "Diciembre 2025 – octubre 2026", co: "El Corte Inglés", role: "Head of Digital", sum: "Analítica, medición, CRO y optimización del producto digital en el eCommerce de El Corte Inglés, Sfera y Supermercados El Corte Inglés, en España y Portugal.",
+  { when: "Diciembre 2025 – octubre 2026", co: "El Corte Inglés", role: "Head of Digital", keys: ["3 eCommerce", "España y Portugal", "IA generativa en procesos"], sum: "Analítica, medición, CRO y optimización del producto digital en el eCommerce de El Corte Inglés, Sfera y Supermercados El Corte Inglés, en España y Portugal.",
     pts: ["Modelo de medición de los negocios digitales y trazabilidad de las ventas.", "Estrategia CRO y optimización de la experiencia en web y app.", "Product roadmap priorizado con datos, insights de cliente y necesidades de negocio.", "Casos de IA generativa y LLM para automatizar procesos, insights y análisis de datos.", "Campañas 360, captación de leads y venta de entradas.", "Puesta en marcha de Connectif como plataforma de marketing automation."] },
-  { when: "Agosto 2018 – marzo 2025", co: "IFEMA MADRID", role: "CMO", sum: "Estrategia de marketing y transformación digital de una organización con más de 50 marcas nacionales e internacionales y un equipo de 25 personas.",
+  { when: "Agosto 2018 – marzo 2025", co: "IFEMA MADRID", role: "CMO", keys: ["+400 % tráfico digital", "+20 % ROI", "Premio rebranding 2022", "Equipo de 25"], sum: "Estrategia de marketing y transformación digital de una organización con más de 50 marcas nacionales e internacionales y un equipo de 25 personas.",
     pts: ["Rebranding de IFEMA MADRID tras 40 años de historia: premio nacional al mejor rebranding de 2022.", "+400 % de tráfico digital y +20 % de ROI.", "Creatividad, branding, medios y performance de marcas como Fitur, ARCO, Fruit Attraction, Salón del Automóvil, MBFWMadrid y MADRING.", "Dirección de equipos de paid media 360, social, analítica, CRM y marketing automation, UX/UI, CRO, contenido y diseño.", "Objetivos de ventas y leads por negocio en ticketing B2B y B2C.", "Modelo data-driven, implantación de Salesforce Marketing Cloud y renovación del ecosistema web."] },
-  { when: "Octubre 2014 – agosto 2018", co: "Vodafone", role: "Manager de Marketing Digital", sum: "Captación digital y generación de leads, con un equipo de 7 personas y más de 6 M€ de presupuesto anual.",
+  { when: "Octubre 2014 – agosto 2018", co: "Vodafone", role: "Manager de Marketing Digital", keys: ["+6 M€ de presupuesto", "Equipo de 7"], sum: "Captación digital y generación de leads, con un equipo de 7 personas y más de 6 M€ de presupuesto anual.",
     pts: ["Performance en SEM, paid social, afiliación, C2C y callback.", "Modelos de captación y conversión de leads para televenta inbound y outbound.", "Producto digital, UX/UI y CRO, con implantación de Adobe Target y Adobe DMP.", "Seguimiento de NPS, LTV, churn, calidad de venta e impagos.", "Modelos comerciales con e-resellers y call centers, y RFP para seleccionar proveedores."] },
   { when: "Enero 2010 – octubre 2014", co: "ONO", role: "Manager de Estrategia e Innovación", sum: "Innovación, alianzas estratégicas y nuevas oportunidades de negocio.",
     pts: ["Lanzamiento de servicios de telefonía fija, TV, móvil e Internet para hogares y empresas.", "Acuerdos estratégicos con partners tecnológicos y análisis de nuevas soluciones."] },
@@ -428,7 +458,7 @@ const EDU = [["Intensive Program en Power BI y Snowflake", "2026"], ["Máster en
 const ENT = [["Viaja por libre · cofundador", "2012 – actualidad. Medio digital de viajes, contenido y SEO; mejor blog de viajes en 2019."], ["Cargacar · fundador", "2015 – 2022. Instalación de cargadores para vehículos eléctricos."], ["Santamania", "2012 – 2018. Destilería boutique: estrategia de marca y lanzamiento."], ["Apps con IA y vibe coding", "2026. Once proyectos de producto, datos, IoT y consumo, detallados más abajo."]];
 const TOOLS = [["Marketing y adquisición", ["SEO", "SEM", "Google Ads", "Meta Ads", "CM360", "Paid media", "Afiliación", "Lead generation", "CPA y ROAS"]], ["Datos y analítica", ["GA4", "Tag Manager", "Looker Studio", "Power BI", "Snowflake", "SQL", "Analítica de conversión"]], ["CRM y MarTech", ["Salesforce Marketing Cloud", "Connectif", "Customer journeys", "Lead nurturing", "Personalización"]], ["Producto y eCommerce", ["CRO", "UX/UI", "WordPress", "Shopify", "Ticketing", "Checkout", "Omnicanalidad"]], ["Diseño y contenido", ["Adobe Creative Cloud", "Adobe Experience Manager", "Figma", "Canva"]], ["IA generativa", ["OpenAI", "Claude", "Gemini", "Microsoft Copilot", "ElevenLabs"]], ["Desarrollo y plataformas", ["GitHub", "Firebase", "Docker", "Node.js", "React", "Kotlin", "Python"]], ["Gestión de proyectos", ["Jira", "Monday.com", "Asana"]]];
 document.getElementById("str").innerHTML = STR.map(([i, c, t, d]) => `<div class="card"><span class="ico" style="--c:${c}"><i data-lucide="${i}"></i></span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join("");
-document.getElementById("jobs").innerHTML = JOBS.map(j => `<article class="card job"><div><div class="when">${esc(j.when)}</div><div class="co">${esc(j.co)}</div></div><div><h3>${esc(j.role)}</h3><p class="sum">${esc(j.sum)}</p><ul>${j.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></article>`).join("")
+document.getElementById("jobs").innerHTML = JOBS.map(j => `<article class="card job"><div><div class="when">${esc(j.when)}</div><div class="co">${esc(j.co)}</div></div><div><h3>${esc(j.role)}</h3><p class="sum">${esc(j.sum)}</p>${j.keys ? `<div class="keys">${j.keys.map(k => `<span class="chip">${esc(k)}</span>`).join("")}</div>` : ""}<details class="more"><summary>Funciones y logros</summary><ul>${j.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details></div></article>`).join("")
   + `<article class="card job"><div><div class="when">1998 – 2010</div><div class="co">Trayectoria previa</div></div><div class="prev">${PREV.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div></article>`;
 document.getElementById("edu").innerHTML = EDU.map(([t, d]) => `<li>${esc(t)}<span>${esc(d)}</span></li>`).join("");
 document.getElementById("ent").innerHTML = ENT.map(([t, d]) => `<li>${esc(t)}<span>${esc(d)}</span></li>`).join("");
