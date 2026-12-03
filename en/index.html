@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javier Blanquer · CMO and Head of Digital</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0B1523">
+<link rel="alternate" hreflang="es" href="https://jjblanquer-netizen.github.io/proyectos/">
+<link rel="alternate" hreflang="en" href="https://jjblanquer-netizen.github.io/proyectos/en/">
+<meta name="description" content="Javier Blanquer, CMO and Head of Digital based in Madrid: 20+ years in marketing, MarTech, eCommerce, CRM and data at El Corte Inglés, IFEMA MADRID and Vodafone, plus eleven projects built with AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  personal portfolio for recruiters: confident, calm, exact
+   IDEA   an app launcher: every project is an app icon with its own colour, opened into a card
+   PICTURE real product screens in device frames, laid out like a launch keynote
+   COLOUR Apps_Jota navy (dark default) with its light theme; one stable data colour per project
+   TYPE   Inter 800 titles, Inter 400 body
+   LAYOUT title across the top, device collage beneath; bands of bento grids; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#F4F7FB,#0B1523);--surface:light-dark(#FFFFFF,#111F30);--raised:light-dark(#FFFFFF,#17283B);--border:light-dark(#CDD7E4,#26384D);--ink:light-dark(#102035,#F3F6FA);--ink2:light-dark(#415570,#B3C1D5);--muted:light-dark(#596B82,#94A5BC);--accent:light-dark(#1764BB,#429BFF);--link:light-dark(#145CB0,#8AC4FF);--action:light-dark(#1D67C2,#2474D6);--ok:light-dark(#176247,#83DEBB);--okbg:light-dark(#E9F6EF,#132D2A);--sel:light-dark(#E0EDFF,#143456)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px);font-weight:800}
+p{margin:0}
+a{color:var(--link)}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--ink2);font-size:18px;max-width:64ch;margin-top:12px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px}
+.ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--c) 16%,transparent);border:1px solid color-mix(in srgb,var(--c) 40%,transparent);color:var(--c)}
+.ico svg{width:24px;height:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.chip{display:inline-block;font-size:13px;color:var(--ink2);background:var(--raised);border:1px solid var(--border);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--border);color:var(--ink);background:var(--surface)}
+.btn.pri{background:var(--action);border-color:var(--action);color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.nav .wrap{display:flex;align-items:center;gap:24px;min-height:64px;padding:0 max(5vw,16px);max-width:none}
+.nav b{font-size:18px;margin-right:auto}
+.nav nav{display:flex;gap:4px;overflow-x:auto}
+.nav nav a{color:var(--ink2);text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap;font-size:15px}
+.nav nav a:hover{background:var(--surface);color:var(--ink)}
+.nav nav a.lang{border:1px solid var(--border);font-weight:700;font-size:13px;padding:6px 10px;margin-left:6px;align-self:center}
+.mlang{font-size:12px;font-weight:700;color:var(--muted);border:1px solid var(--border);border-radius:6px;padding:2px 6px;margin-left:8px;vertical-align:middle}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .18s,opacity .18s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{display:flex;flex-direction:column;padding:8px max(5vw,16px) 20px;border-top:1px solid var(--border);background:var(--bg)}
+.mnav[hidden]{display:none}
+.mnav a:not(.btn){border-radius:0;color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;padding:14px 4px;border-bottom:1px solid var(--border)}
+.mnav .btn{margin-top:16px;justify-content:center;min-height:48px}
+@media(max-width:700px){.nav nav:not(.mnav){display:none}.burger{display:flex}.navcta{display:none}}
+@media(min-width:701px){.mnav{display:none!important}}
+</style>
+<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Sections"><a href="#perfil">Profile</a><a href="#cv">CV</a><a href="#ia">AI</a><a href="#proyectos">Projects</a><a href="#contacto">Contact</a><a class="lang" href="../" hreflang="es" lang="es" aria-label="Versión en español">ES</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a><button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button></div><nav class="mnav" id="mnav" aria-label="Menu" hidden><a href="#perfil">Profile</a><a href="#cv">CV</a><a href="#ia">AI</a><a href="#proyectos">Projects</a><a href="#contacto">Contact</a><a href="../" hreflang="es" lang="es">Español <span class="mlang">ES</span></a><a class="btn pri" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
+
+<style>
+.navcta{min-height:40px;padding:0 14px;font-size:14px}
+.hero{padding-bottom:0}
+.hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;margin-top:6px}
+.hero .who{color:var(--muted);font-weight:500}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:600;color:var(--accent);margin-top:12px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.figs div{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px}
+.figs strong{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:800;line-height:1.1;color:var(--c);white-space:nowrap}
+.figs span{font-size:14px;color:var(--ink2)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.stage{position:relative;max-width:1240px;margin:48px auto 0;aspect-ratio:16/7.2}
+.stage img{position:absolute;height:auto;filter:drop-shadow(0 18px 30px rgb(0 0 0/.35))}
+.stage .s1{left:16%;width:68%;bottom:0}
+.stage .s2{left:2%;width:17%;bottom:-2%}
+.stage .s3{right:2%;width:17%;bottom:-2%}
+.logos{border-block:1px solid var(--border);background:var(--surface);padding:22px max(5vw,16px)}
+.logos .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 36px}
+.logos small{color:var(--muted);font-size:14px;margin-right:8px}
+.logos b{font-size:clamp(17px,1.8vw,22px);font-weight:800;letter-spacing:-.01em;color:var(--ink2);white-space:nowrap}
+@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:640px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.navcta{display:none}}
+@media(max-width:600px){.stage{aspect-ratio:16/12}.stage .s1{left:0;width:100%;top:0;bottom:auto}.stage .s2{left:4%;width:30%;bottom:0}.stage .s3{right:4%;width:30%;bottom:0}}
+</style>
+<section class="band hero" id="inicio"><div class="wrap">
+  <div class="top">
+    <div>
+      <p class="who">Madrid · Marketing, eCommerce, data and AI</p>
+      <h1>Javier Blanquer</h1>
+      <p class="role">CMO · Head of Digital · MarTech, eCommerce and Customer Experience</p>
+      <p class="lead">20+ years in marketing, 15 of them leading strategy, media, eCommerce, CRM and data at El Corte Inglés, IFEMA MADRID and Vodafone. I lead teams and business with a focus on sales, ROI and ROAS, and I also build digital products with AI.</p>
+      <div class="cta"><a class="btn pri" href="#cv">View my CV</a><a class="btn" href="#proyectos">See my AI projects</a></div>
+    </div>
+    <div class="figs">
+      <div style="--c:var(--accent)"><strong>20+</strong><span>years of experience, 15 leading marketing</span></div>
+      <div style="--c:#2DD4BF"><strong>+400%</strong><span>digital traffic at IFEMA MADRID</span></div>
+      <div style="--c:#FBBF24"><strong>€6M</strong><span>annual budget at Vodafone</span></div>
+      <div style="--c:#A78BFA"><strong>11</strong><span>projects built with AI in 2026</span></div>
+    </div>
+  </div>
+  <div class="stage" aria-label="Screenshots of BiciGuasa, MoneyGuasa and RadioGuasa">
+    <img class="s1" src="../img/bici_ruta.webp" alt="BiciGuasa: 3D route with power, speed and gradient" width="1300" height="818">
+    <img class="s2" src="../img/money_home.webp" alt="MoneyGuasa: home with indices and stocks" width="420" height="821">
+    <img class="s3" src="../img/radio.webp" alt="RadioGuasa: recent and favourite stations" width="420" height="821">
+  </div>
+</div></section>
+<div class="logos"><div class="wrap"><small>Experience at</small><b>El Corte Inglés</b><b>IFEMA MADRID</b><b>Vodafone</b><b>ONO</b><b>Auna</b><b>Vía Digital</b></div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;margin-top:32px;align-items:start}
+.about .card p{font-size:17px}
+.about .card p+p{margin-top:14px}
+.str{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.str .card{display:flex;gap:14px;padding:18px}
+.str h3{font-size:17px}
+.str p{font-size:14px;color:var(--ink2);margin-top:4px}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.wins div{border-top:3px solid var(--c);padding:16px 4px 0}
+.wins strong{display:block;font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1.1}
+.wins span{color:var(--ink2);font-size:15px}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.wins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.str,.wins{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="perfil"><div class="wrap">
+  <h2>Professional summary</h2>
+  <div class="about">
+    <div class="card">
+      <p>Marketing professional with 20+ years of experience and 15 years leading marketing, MarTech, 360 media and performance, eCommerce, CRM, data, customer experience and digital product strategies in B2C and B2B organisations.</p>
+      <p>I have led multidisciplinary teams of up to 25 people, as well as agencies and vendors, and driven digital transformation and AI adoption. I work with a strong focus on data, sales and digital measurement, optimising ROI and ROAS and transforming complex ecosystems.</p>
+      <p>In 2026 I went one step further: I design and build my own tools and apps with AI. That is why I speak the same language as product, data and technology teams.</p>
+    </div>
+    <div class="str" id="str"></div>
+  </div>
+  <div class="wins">
+    <div style="--c:#429BFF"><strong>+400%</strong><span>digital traffic and +20% ROI at IFEMA MADRID</span></div>
+    <div style="--c:#FBBF24"><strong>2022 award</strong><span>national award for best rebranding, after 40 years of the IFEMA brand</span></div>
+    <div style="--c:#2DD4BF"><strong>50+ brands</strong><span>such as Fitur, ARCO and Fruit Attraction, with a team of 25</span></div>
+    <div style="--c:#FB7185"><strong>€6M+</strong><span>annual budget for digital acquisition at Vodafone</span></div>
+    <div style="--c:#A78BFA"><strong>3 eCommerce sites</strong><span>El Corte Inglés, Sfera and Supermercados, in Spain and Portugal</span></div>
+    <div style="--c:#A3E635"><strong>Best blog 2019</strong><span>Viaja por libre, the travel media outlet I co-founded in 2012</span></div>
+  </div>
+</div></section>
+
+<style>
+.tl{margin-top:32px;display:grid;gap:16px}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px}
+.job .when{color:var(--muted);font-size:14px}
+.job .co{font-size:20px;font-weight:800;color:var(--ink);margin-top:4px}
+.job h3{font-size:19px}
+.job .sum{color:var(--ink2);margin-top:6px}
+.job ul{margin:12px 0 0;padding-left:18px}
+.job li+li{margin-top:6px}
+.prev{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.prev .chip{white-space:normal}
+.cvgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.cvgrid h3{font-size:18px;margin-bottom:12px}
+.cvgrid ul{margin:0;padding:0;list-style:none}
+.cvgrid li{padding:8px 0;border-top:1px solid var(--border)}
+.cvgrid li:first-child{border-top:0;padding-top:0}
+.cvgrid li span{display:block;color:var(--muted);font-size:14px}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:16px}
+.tools h4{margin:0 0 8px;font-size:15px}
+.tools div{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:900px){.cvgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px}.tools{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.cover{padding:clamp(56px,8vw,112px) max(5vw,16px);background:color-mix(in srgb,var(--c) 13%,var(--bg));border-block:1px solid color-mix(in srgb,var(--c) 35%,var(--border))}
+.cover .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 40px;align-items:end}
+.cn{font-size:clamp(72px,11vw,150px);font-weight:800;line-height:.85;letter-spacing:-.04em;color:var(--c)}
+.cover h2{font-size:clamp(34px,5vw,60px)}
+.cover p{color:var(--ink2);font-size:clamp(17px,1.6vw,20px);margin-top:12px;max-width:62ch}
+.cf{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cf .chip{font-size:14px;padding:5px 12px;border-color:color-mix(in srgb,var(--c) 45%,var(--border))}
+@media(max-width:640px){.cover .wrap{grid-template-columns:minmax(0,1fr)}}
+.more{margin-top:12px}
+.more summary{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:var(--link);font-weight:600;cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:6px;border:1px solid var(--border);font-weight:700}
+.more[open] summary::before{content:"–"}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.keys .chip{color:var(--ink);font-weight:600}
+.cvall{margin-top:16px}
+.cvall>summary{justify-content:center;width:100%;min-height:52px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+</style>
+<section class="cover" id="cv" style="--c:#429BFF"><div class="wrap"><span class="cn">01</span><div><h2>Career</h2><p>20+ years in marketing, eCommerce, CRM and data, the last 15 leading teams, budgets and strategy at large companies.</p><div class="cf"><span class="chip">El Corte Inglés</span><span class="chip">IFEMA MADRID</span><span class="chip">Vodafone</span><span class="chip">ONO</span><span class="chip">Auna</span><span class="chip">Vía Digital</span></div></div></div></section>
+<section class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">A summary of each role; expand to see responsibilities and achievements. For references or my CV in PDF, message me on LinkedIn.</p>
+  <div class="tl" id="jobs"></div>
+  <details class="more cvall"><summary>Education, entrepreneurship, languages and tools</summary>
+  <div class="cvgrid">
+    <div class="card"><h3>Education</h3><ul id="edu"></ul></div>
+    <div class="card"><h3>Entrepreneurship</h3><ul id="ent"></ul></div>
+    <div class="card"><h3>Languages</h3><ul><li>Spanish<span>Native</span></li><li>English<span>B2, spoken and written</span></li></ul></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3 style="font-size:18px">Skills and tools</h3><div class="tools" id="tools"></div></div>
+  </details>
+</div></section>
+
+<style>
+.tile{display:flex;flex-direction:column;gap:12px}
+.tile .hd{display:flex;align-items:center;gap:14px}
+.tile h3{font-size:18px}
+.tile p{color:var(--ink2);font-size:15px}
+.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
+.route::before{content:"";position:absolute;left:10%;right:10%;top:23px;height:4px;border-radius:4px;background:var(--accent)}
+.stop{position:relative;text-align:center}
+.stop i{display:grid;place-items:center;width:50px;height:50px;margin:0 auto 12px;border-radius:50%;background:var(--bg);border:4px solid var(--accent);font-style:normal;font-weight:800;color:var(--accent)}
+.stop.on i{background:var(--accent);color:var(--bg)}
+.stop b{display:block;font-size:17px}
+.stop span{display:block;font-size:14px;color:var(--ink2);max-width:22ch;margin:4px auto 0}
+.subh{font-size:24px;font-weight:700;margin-top:64px}
+@media(max-width:700px){.route{grid-template-columns:minmax(0,1fr);gap:18px}.route::before{left:23px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.stop{display:grid;grid-template-columns:50px minmax(0,1fr);gap:0 16px;text-align:left;align-items:center}.stop i{margin:0;grid-row:span 2}.stop span{margin:0}}
+</style>
+<section class="cover" id="ia" style="--c:#A78BFA"><div class="wrap"><span class="cn">02</span><div><h2>Marketing, MarTech and AI</h2><p>How I combine business, marketing technology and artificial intelligence: what I use, how I work with it and which platforms I build on.</p><div class="cf"><span class="chip">AI stack</span><span class="chip">Vibe coding with method</span><span class="chip">GitHub and Firebase</span></div></div></div></section>
+<section class="band"><div class="wrap">
+  <h2>A marketing and business profile, MarTech-savvy and AI-literate</h2>
+  <p class="lead">AI is part of my day-to-day: to build products, to create content and inside the products themselves, always with method and my own judgement.</p>
+  <div class="grid3" id="ai"></div>
+  <h3 class="subh">Vibe coding, with method</h3>
+  <p class="lead">AI writes the code; I bring the problem, the judgement and the validation.</p>
+  <div class="route" id="route"></div>
+  <div class="grid3" id="prac"></div>
+</div></section>
+
+<style>
+.base{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin-top:32px}
+.big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}
+.big+.big{margin-top:16px}
+.big h3{font-size:22px;margin-top:10px}
+.big ul{margin:0;padding-left:18px;color:var(--ink2)}
+.big li+li{margin-top:6px}
+.side{display:grid;gap:16px}
+@media(max-width:900px){.base{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.big{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="herramientas" style="padding-top:0"><div class="wrap">
+  <h2>GitHub and Firebase, the foundation of my projects</h2>
+  <p class="lead">The two platforms I have used most, alongside my own home infrastructure.</p>
+  <div class="base">
+    <div>
+      <div class="card big"><div><span class="ico" style="--c:var(--ink)"><i data-lucide="github"></i></span><h3>GitHub</h3></div>
+        <ul><li>Repositories and version control for my projects.</li><li>GitHub Pages: PuraGuasa, the RadioGuasa station catalogue, the SplitGuasa redirect and this very website.</li><li>Lesson learned: GitHub revokes tokens pushed to public repositories.</li></ul></div>
+      <div class="card big"><div><span class="ico" style="--c:#FBBF24"><i data-lucide="flame"></i></span><h3>Firebase</h3></div>
+        <ul><li>Auth with Google and email, Firestore in Madrid, Hosting with a custom domain and App Check.</li><li>Realtime Database with server time for PuraGuasa multiplayer.</li><li>Versioned security rules based on group membership.</li><li>Analytics with user consent in SplitGuasa, RadioGuasa and IPTV Guasa.</li></ul></div>
+    </div>
+    <div class="side">
+      <div class="card tile"><div class="hd"><span class="ico" style="--c:var(--accent)"><i data-lucide="container"></i></span><h3>Docker on my own server</h3></div><p>Five self-hosted services on a NAS with Container Station.</p></div>
+      <div class="card tile"><div class="hd"><span class="ico" style="--c:var(--accent)"><i data-lucide="network"></i></span><h3>Tailscale</h3></div><p>Encrypted remote access and HTTPS without opening router ports.</p></div>
+      <div class="card tile"><div class="hd"><span class="ico" style="--c:var(--accent)"><i data-lucide="cloud"></i></span><h3>Google Cloud</h3></div><p>OAuth and APIs for GA4, Search Console and Maps 3D.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink2);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--sel);border-color:var(--accent);color:var(--ink);font-weight:600}
+.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.proj{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.media{background:color-mix(in srgb,var(--c) 10%,var(--bg));border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:center;gap:4%;padding:20px;height:clamp(240px,26vw,330px)}
+.media img{height:100%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 18px rgb(0 0 0/.3))}
+.media.two img{max-width:48%}
+.media.one img{max-width:100%}
+.media .ico{width:120px;height:120px;border-radius:30px}.media .ico svg{width:56px;height:56px}
+.pb{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.ph{display:flex;align-items:center;gap:14px}
+.ph h3{font-size:22px}
+.ph small{display:block;color:var(--muted);font-size:13px}
+.st{align-self:flex-start;font-size:13px;font-weight:600;color:var(--ok);background:var(--okbg);border-radius:999px;padding:3px 10px}
+.pb .tag{color:var(--ink2)}
+.pb dl{margin:0;display:grid;gap:10px}
+.pb dt{font-size:13px;font-weight:700;color:var(--c)}
+.pb dd{margin:2px 0 0}
+details summary{cursor:pointer;color:var(--link);font-weight:600;min-height:32px}
+details ul{margin:8px 0 0;padding-left:18px;color:var(--ink2)}
+details li+li{margin-top:4px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.go{font-weight:600}
+@media(max-width:900px){.plist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cover" id="proyectos" style="--c:#2DD4BF"><div class="wrap"><span class="cn">03</span><div><h2>Projects built with AI</h2><p>Eleven real projects in 2026, from idea to working product: marketing tools, products with a business model, Android apps and hardware.</p><div class="cf"><span class="chip">Marketing, data and AI</span><span class="chip">Product and business</span><span class="chip">Android apps</span><span class="chip">Hardware and IoT</span></div></div></div></section>
+<section class="band"><div class="wrap">
+  <h2>Eleven projects, four areas</h2>
+  <p class="lead">Each with its challenge and what I learned; expand to see what I built. Status as of December 2026.</p>
+  <div class="filters" role="group" aria-label="Filter by area" id="filters"></div>
+  <div class="plist" id="plist"></div>
+</div></section>
+
+<section class="cover" id="metodo" style="--c:#FBBF24"><div class="wrap"><span class="cn">04</span><div><h2>Who I am and how I work</h2><p>People, method and impact: how I like to work with teams, clients and other areas of the company.</p><div class="cf"><span class="chip">Teamwork</span><span class="chip">Training and growing people</span><span class="chip">Always learning</span></div></div></div></section>
+<section class="band"><div class="wrap">
+  <h2>Who I am</h2>
+  <p class="lead">What drives me, beyond results.</p>
+  <div class="grid3" id="soft"></div>
+  <h2 style="margin-top:64px">How I work</h2>
+  <p class="lead">Principles learned by building, which I apply in any team.</p>
+  <div class="grid3" id="met"></div>
+</div></section>
+
+<style>
+.give .num{font-size:44px;font-weight:800;color:var(--c);line-height:1}
+.give h3{font-size:20px}
+.quote{margin-top:40px;text-align:center;font-size:clamp(22px,3vw,32px);font-weight:700;letter-spacing:-.01em}
+.quote+p{text-align:center;color:var(--ink2);margin-top:8px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>What I can bring to your company</h2>
+  <p class="lead">A marketing leader with business results who also understands technology because he builds it.</p>
+  <div class="grid3">
+    <div class="card tile give" style="--c:#60A5FA"><span class="num">01</span><h3>Measurable growth</h3><p>Strategy, media and eCommerce focused on sales, leads, ROI and ROAS, with teams, agencies and multi-million budgets.</p></div>
+    <div class="card tile give" style="--c:#A78BFA"><span class="num">02</span><h3>AI put into operation</h3><p>I know where AI adds value and where it does not: real use cases, validated results, costs, security and adoption by teams.</p></div>
+    <div class="card tile give" style="--c:#2DD4BF"><span class="num">03</span><h3>A bridge between business and technology</h3><p>I translate business goals into product, data and MarTech, and talk to IT and product teams without intermediaries.</p></div>
+  </div>
+  <p class="quote">“AI doesn’t replace judgement: it amplifies it.”</p>
+  <p>What makes a good result is knowing which problem to solve, how to measure it and when something has not been proven yet.</p>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact h2{font-size:clamp(36px,5vw,64px)}
+.links{display:grid;gap:12px}
+.links a{display:flex;align-items:center;gap:12px;justify-content:space-between}
+footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;border-top:1px solid var(--border)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contacto" style="background:var(--surface);border-block:1px solid var(--border)"><div class="wrap contact">
+  <div><h2>Shall we talk?</h2><p class="lead">Want to know more about my projects?</p></div>
+  <div class="links" id="links"></div>
+</div></section>
+<footer><div class="wrap"><span>Javier Blanquer · CMO · Head of Digital · Madrid</span><span>Marketing · Data · Applied AI · Digital product</span></div></footer>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+{
+// Contact details shown in the final section.
+const CONTACT = { email: "", linkedin: "https://www.linkedin.com/in/jjblanquer/" };
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tile = ([icon, c, t, d]) => `<div class="card tile"><div class="hd"><span class="ico" style="--c:${c}"><i data-lucide="${icon}"></i></span><h3>${esc(t)}</h3></div><p>${esc(d)}</p></div>`;
+
+const ai = [
+  ["message-square-code", "#A78BFA", "Development copilot", "Claude as my main copilot, with one project per app and a status document to resume any work in a new chat."],
+  ["puzzle", "#2DD4BF", "My own skills", "The Apps_Jota design system, a Google Play release checklist and a content pipeline for AI characters."],
+  ["plug-zap", "#60A5FA", "Connectors and agents", "MCP connectors for Gmail, Drive, Calendar, Strava and Firebase; my own agents for weekly SEO and email triage."],
+  ["brain", "#22D3EE", "LLMs inside the product", "Claude, OpenAI and Gemini interchangeable via API, and local models in LM Studio when zero cost matters."],
+  ["image", "#F0ABFC", "Generative AI", "Images with GPT Image and Nano Banana; video and voice prompts for Veo, Kling, Higgsfield and ElevenLabs."],
+  ["shield-check", "#A3E635", "Responsible use", "LLM output validated against evidence, deterministic rules where errors are not acceptable, encrypted keys and a warning before spending credits."],
+];
+const route = [["Problem", "What to solve, for whom and how to measure it"], ["Specification", "Edge cases, data and design with Apps_Jota"], ["Generation", "Small, self-contained blocks built with AI"], ["Real-world test", "On the phone, the TV, the car or the bike"], ["Iteration", "Exact error, fix and new version"]];
+const prac = [
+  ["file-text", "#429BFF", "Persistent context", "A status document per project and projects with memory: every new chat starts knowing where we are."],
+  ["test-tube", "#429BFF", "Verifiable deliveries", "Automated tests, syntax checks before delivery, one zip and a single command with rollback."],
+  ["key-round", "#429BFF", "Clear limits", "No keys in the chat, commands that check before deleting, and anything untested is stated as such."],
+];
+const met = [
+  ["chart-line", "#429BFF", "Data first", "I validate with real data and against the market leader: Rouvy, real Google searches, historical CTR."],
+  ["layers", "#429BFF", "Small, tested increments", "One change at a time, tested for real before moving on."],
+  ["shield-check", "#429BFF", "Security by design", "Secrets out of the code, authentication, defence in depth and a backup before touching data."],
+  ["scale", "#429BFF", "Honesty about what is unverified", "I separate what is confirmed from hypotheses and propose the small test that settles it."],
+  ["settings", "#429BFF", "Reproducible deliveries", "Versioning, a single command to deploy, a rollback plan and a reinstall guide."],
+  ["bot", "#429BFF", "AI speeds things up, the judgement is mine", "AI multiplies execution; I set the problem, the priorities and the validation."],
+];
+const P = [
+  { area: "mkt", icon: "users", c: "#A78BFA", name: "Synthetic Panel", kind: "Marketing · AI", status: "Running on my server", tag: "A focus group of AI agents that evaluates ad creatives before investing in media.", img: ["panel_inicio", "panel_evol"], wide: true,
+    reto: "Test creatives without the cost or timelines of a real focus group, and with opinions that are not carbon copies.",
+    built: ["Agents with full buyer persona profiles: motivations, objections, biases and 10 parameters.", "A 4-stage protocol: individual interview, debate, re-vote and moderator verdict.", "Creative Readiness Score (CRS, 0–100) weighted across 8 dimensions.", "A/B tests, model comparison and automatic iteration: one banner went from 62.1 to 66.4 in five rounds.", "Multi-LLM: Claude, OpenAI, Gemini and local models; 488 automated tests."],
+    learn: "Differentiation lives in the persona profile, not the prompt. And a stated opinion is not behaviour: the CRS measures barriers, not clicks.", stack: ["Node / Express", "React", "PostgreSQL", "Docker", "LLM APIs"] },
+  { area: "mkt", icon: "chart-line", c: "#60A5FA", name: "Viaja por libre dashboard", kind: "Marketing · Data", status: "Used daily", tag: "My own dashboard combining GA4, Search Console and Core Web Vitals, with a weekly SEO agent.", img: ["dash_seo", "dash_agente"], wide: true,
+    reto: "My travel blog, around 12 years old, suffered SEO drops and the data was spread across several tools.",
+    built: ["OAuth connection to GA4 (data, real-time and admin), Search Console, CrUX and PageSpeed.", "Seven sections: Summary, Today, Traffic, Sources, Engagement, SEO and SEO Agent.", "Day-of-week aligned comparisons, compensating for Search Console delay.", "SEO agent: separates real drops, CTR issues and seasonality, finds opportunities and sends alerts via Telegram."],
+    learn: "Good data matters more than design: questioning odd figures uncovered mislabelled channels and findings based on tiny volumes.", stack: ["GA4 Data API", "Search Console API", "CrUX", "OAuth", "Chart.js", "Docker"] },
+  { area: "mkt", icon: "video", c: "#FB923C", name: "Scouz", kind: "Marketing · Client (JBS agency)", status: "Client project", tag: "Social media strategy and a video factory for a youth football scouting platform.",
+    reto: "Attract active players to a two-sided marketplace: clubs pay, but without players there is no data to sell.",
+    built: ["Executive proposal for the CEO and CFO: from 50 to about 22 slides, conclusion-led headlines and a closed scope.", "TikTok and Instagram strategy built on three buyer personas: player, mother and scout.", "Recurring formats such as Player of the Week, with the reveal at the end and no daily posting.", "In-house video factory: 3 styles, 3 colours, original royalty-free music and automatic covers."],
+    learn: "For a brand, templates beat generative AI: exact data, consistent design and repeatable results.", stack: ["Python", "Flask", "Pillow", "ffmpeg", "TikTok · Instagram"] },
+  { area: "prod", icon: "receipt", c: "#2DD4BF", name: "SplitGuasa", kind: "Product · Business", status: "Web live · native app in testing", tag: "From an app to split expenses among friends to a multi-user freemium product.", img: ["split"], wide: true, link: ["splitguasa.app", "https://splitguasa.app/"],
+    reto: "Turn a homemade PWA, with no login and open data, into a secure, commercial product.",
+    built: ["Accounts with Firebase Auth and Firestore in Madrid, group-membership rules and App Check.", "Exact calculation engine: balances always add up to zero, tested with edge cases.", "Multi-currency, recurring expenses, approval-based invitations and a Spanish / English version.", "Freemium model: Free, Plus (€2.99/month), Groups (€9.99 one-off) and Business.", "Custom domain, landing page with FAQ, authenticated email and a native app with Capacitor."],
+    learn: "The backend is the product: authentication, rules and App Check are built once and serve web, Android and iOS.", stack: ["Firebase Auth", "Firestore", "Firebase Hosting", "Capacitor", "GitHub Pages"] },
+  { area: "prod", icon: "wallet", c: "#A3E635", name: "MoneyGuasa", kind: "Product · Finance", status: "v1.2.4 in family use", tag: "A family investment PWA with live prices, reports and AI analysis.", img: ["money_home", "money_informes"], note: "Amounts hidden for privacy.",
+    reto: "Track the family's stocks, funds, crypto and pension plans in one place, with no subscriptions and without giving away data.",
+    built: ["Multi-profile portfolio with roles, consolidation in euros and daily performance reports.", "Free market, crypto and news APIs, with caching and a non-blocking start-up.", "AI analysis: a deterministic risk engine plus Claude or OpenAI explanations validated against the data.", "Three themes, a desktop version and micro-interactions such as drag and drop."],
+    learn: "Data first: any action that deletes or overwrites data needs a warning, a check and a backup.", stack: ["Node 20", "PostgreSQL 16", "React + Vite", "Docker", "Tailscale"] },
+  { area: "prod", icon: "search", c: "#818CF8", name: "PuraGuasa", kind: "Product · Game", status: "Live · v1.1.0", tag: "A real-time social deduction game: everyone on their own phone, and one of you is the impostor.", img: ["pura"], link: ["Play PuraGuasa", "https://jjblanquer-netizen.github.io/puraguasa/"],
+    reto: "A group game where every player uses their own phone, synchronised in real time, with no server of my own.",
+    built: ["First version in React Native with 28 tests; then rewritten as a multiplayer web app.", "JavaScript SPA with Firebase Realtime Database, published on GitHub Pages.", "Clocks synchronised to server time and game phases controlled by the host.", "250 words in 15 categories and 20 original avatars, optimised from 19 MB to 272 KB."],
+    learn: "One phone or many changes the whole product: with one per person, the challenge shifts from privacy to synchronisation.", stack: ["JavaScript", "Firebase RTDB", "GitHub Pages", "PWA"] },
+  { area: "and", icon: "radio", c: "#FB7185", name: "RadioGuasa", kind: "Android · Phone and car", status: "Preparing for Google Play", tag: "Internet radio for phone, Android Auto and Android Automotive.", img: ["radio"],
+    reto: "A radio app that really works in the car, with a Spotify-level experience, to sell on Google Play.",
+    built: ["Native app in Kotlin and Jetpack Compose with the Media3 player.", "Catalogue from a public API, backed up on GitHub Pages, with 130 seed stations.", "Android Auto: folders in a grid, stations in a list, voice search and a play queue.", "Automatic reconnection and initial-letter artwork when a station has no logo; 91 iterated builds."],
+    learn: "With Android Auto, the only confirmation is testing in the car: I always kept what was confirmed separate from hypotheses.", stack: ["Kotlin", "Compose", "Media3", "Android Auto", "Firebase"] },
+  { area: "and", icon: "tv", c: "#22D3EE", name: "IPTV Guasa", kind: "Android · Phone and TV", status: "Testing on device", tag: "A media player for phone, Android TV and Google TV, with Chromecast casting.", img: ["iptv_tv"], wide: true,
+    reto: "A carefully crafted, high-performance player for Xtream and M3U lists, ready for Google Play.",
+    built: ["A single APK adapted to phone and TV: remote control, focus and orientation.", "Playback with Media3 and casting to Chromecast.", "Programme guide and logos with request limits and back-off on server errors.", "Play requirements: analytics consent, legal notices and targetSdk 36."],
+    learn: "If the provider allows only one device, making fewer requests is a feature, not a detail.", stack: ["Kotlin", "Compose", "Media3", "Google Cast", "Firebase"] },
+  { area: "hw", icon: "bike", c: "#FBBF24", name: "BiciGuasa", kind: "Hardware · Sport", status: "Used in my training", tag: "A 3D virtual route simulator for my smart bike, in the style of Rouvy.", img: ["bici_home"], wide: true,
+    reto: "Ride real routes in 3D on my Zycle ZBike 2, with realistic physics and Strava sync.",
+    built: ["Standard Bluetooth (FTMS) connection: power, cadence, heart rate, gears and resistance.", "Google 3D map with elevation profile, cycling HUD and physics based on watts, weight and gradient.", "ZWO and FIT workouts, history and automatic upload to Strava.", "Desktop app for macOS built with Electron."],
+    learn: "I validated against the market leader: same watts on the same climb; the speed gap came from the configured weight.", stack: ["JavaScript", "Web Bluetooth", "Google Maps 3D", "Strava API", "Electron"] },
+  { area: "hw", icon: "bell-ring", c: "#F0ABFC", name: "Smart doorbell", kind: "IoT", status: "Working end to end", tag: "A phone alert every time the doorbell rings, with low-cost hardware.",
+    reto: "The door intercom only rings inside the house, and the commercial solution cost over €500.",
+    built: ["M5Stack Atom Echo WiFi microphone (ESP32) with ESPHome firmware that streams audio to the server.", "Python detector in Docker that compares the sound with 5 real recordings of the doorbell.", "Simultaneous alerts via Telegram and self-hosted ntfy, visible logs and automatic clean-up."],
+    learn: "Calibrating with real data gives you margin: the doorbell scores 0.75–0.90 and noise never goes above 0.46.", stack: ["ESP32", "ESPHome", "Python", "Docker", "Telegram"] },
+  { area: "hw", icon: "notebook-pen", c: "#C9D3E0", name: "Misnoticas", kind: "Infrastructure", status: "Used on PC and phone", tag: "An Evernote-style notes app, local-first and self-hosted.",
+    reto: "Notes with images on PC and phone, in sync, without any data leaving my own infrastructure.",
+    built: ["Single-file PWA: notebooks, tags, image editor, search and multi-select.", "A full copy on every device and a retry queue to work offline.", "My own API and PostgreSQL with Spanish full-text search, running in Docker.", "Encrypted remote access without opening ports, and a reinstall package in case of disk failure."],
+    learn: "Sync is the hard part; the interface is the easy one. With client-generated IDs, every device is a backup.", stack: ["PWA", "IndexedDB", "Node / Express", "PostgreSQL 16", "Tailscale"] },
+];
+const AREAS = [["all", "All"], ["mkt", "Marketing, data and AI"], ["prod", "Product and business"], ["and", "Android apps"], ["hw", "Hardware and IoT"]];
+const ALT = { panel_inicio: "Synthetic Panel: home and history", panel_evol: "Synthetic Panel: score evolution", dash_seo: "Dashboard: SEO section", dash_agente: "Dashboard: SEO agent findings", split: "SplitGuasa: group, reports and new expense", money_home: "MoneyGuasa: home", money_informes: "MoneyGuasa: reports", pura: "PuraGuasa: home", radio: "RadioGuasa: home", iptv_tv: "IPTV Guasa on Google TV", bici_home: "BiciGuasa: home with routes" };
+const media = p => {
+  if (!p.img) return `<div class="media" style="--c:${p.c}"><span class="ico"><i data-lucide="${p.icon}"></i></span></div>`;
+  const imgs = p.img.map(n => `<img src="../img/${n}.webp" alt="${esc(ALT[n])}">`).join("");
+  return `<div class="media ${p.img.length > 1 && !p.wide ? "two" : "one"}" style="--c:${p.c}">${p.wide && p.img.length > 1 ? `<img src="../img/${p.img[0]}.webp" alt="${esc(ALT[p.img[0]])}">` : imgs}</div>`;
+};
+const card = p => `<article class="card proj" data-area="${p.area}" style="--c:${p.c}">${media(p)}<div class="pb">
+  <div class="ph"><span class="ico"><i data-lucide="${p.icon}"></i></span><div><h3>${esc(p.name)}</h3><small>${esc(p.kind)}</small></div></div>
+  <span class="st">● ${esc(p.status)}</span>
+  <p class="tag">${esc(p.tag)}</p>
+  <dl><div><dt>The challenge</dt><dd>${esc(p.reto)}</dd></div><div><dt>What I learned</dt><dd>${esc(p.learn)}</dd></div></dl>
+  <details><summary>What I built</summary><ul>${p.built.map(b => `<li>${esc(b)}</li>`).join("")}</ul></details>
+  ${p.note ? `<small style="color:var(--muted)">${esc(p.note)}</small>` : ""}
+  ${p.link ? `<a class="go" href="${p.link[1]}" target="_blank" rel="noopener">${esc(p.link[0])} ↗</a>` : ""}
+  <div class="stack">${p.stack.map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>
+</div></article>`;
+
+
+const STR = [
+  ["megaphone", "#60A5FA", "Strategy and brand", "Rebranding, creative and positioning for 50+ brands."],
+  ["target", "#FB7185", "360 media and performance", "SEM, paid social, CM360, affiliates and lead generation focused on CPA and ROAS."],
+  ["chart-line", "#2DD4BF", "Data and measurement", "GA4, Tag Manager, Looker Studio, Power BI, Snowflake and SQL."],
+  ["shopping-cart", "#FBBF24", "eCommerce, CRO and product", "Data-driven roadmap, UX/UI, checkout, ticketing and omnichannel."],
+  ["mail", "#22D3EE", "CRM and automation", "Salesforce Marketing Cloud, Connectif, journeys and personalisation."],
+  ["sparkles", "#A78BFA", "Applied AI", "Generative AI and LLM use cases in companies, and my own AI apps."],
+];
+const JOBS = [
+  { when: "December 2025 – October 2026", co: "El Corte Inglés", role: "Head of Digital", keys: ["3 eCommerce sites", "Spain and Portugal", "Generative AI in processes"], sum: "Analytics, measurement, CRO and digital product optimisation across the eCommerce of El Corte Inglés, Sfera and Supermercados El Corte Inglés, in Spain and Portugal.",
+    pts: ["Measurement model for the digital businesses and end-to-end sales tracking.", "CRO strategy and experience optimisation on web and app.", "Product roadmap prioritised with data, customer insights and business needs.", "Generative AI and LLM use cases to automate processes, insights and data analysis.", "360 campaigns, lead generation and ticket sales.", "Launch of Connectif as the marketing automation platform."] },
+  { when: "August 2018 – March 2025", co: "IFEMA MADRID", role: "CMO", keys: ["+400% digital traffic", "+20% ROI", "2022 rebranding award", "Team of 25"], sum: "Marketing strategy and digital transformation for an organisation with 50+ national and international brands and a team of 25.",
+    pts: ["Rebranding of IFEMA MADRID after 40 years: national award for best rebranding of 2022.", "+400% digital traffic and +20% ROI.", "Creative, branding, media and performance for brands such as Fitur, ARCO, Fruit Attraction, Salón del Automóvil, MBFWMadrid and MADRING.", "Led teams covering 360 paid media, social, analytics, CRM and marketing automation, UX/UI, CRO, content and design.", "Sales and lead targets per business in B2B and B2C ticketing.", "Data-driven model, Salesforce Marketing Cloud roll-out and a renewed web ecosystem."] },
+  { when: "October 2014 – August 2018", co: "Vodafone", role: "Digital Marketing Manager", keys: ["€6M+ budget", "Team of 7"], sum: "Digital acquisition and lead generation, with a team of 7 and an annual budget of over €6M.",
+    pts: ["Performance across SEM, paid social, affiliates, C2C and callback.", "Lead acquisition and conversion models for inbound and outbound telesales.", "Digital product, UX/UI and CRO, with Adobe Target and Adobe DMP roll-out.", "Tracking of NPS, LTV, churn, sales quality and bad debt.", "Commercial models with e-resellers and call centres, and RFPs to select vendors."] },
+  { when: "January 2010 – October 2014", co: "ONO", role: "Strategy and Innovation Manager", sum: "Innovation, strategic partnerships and new business opportunities.",
+    pts: ["Launch of landline, TV, mobile and internet services for homes and businesses.", "Strategic agreements with technology partners and analysis of new solutions."] },
+];
+const PREV = ["Processes and Reporting Manager · ONO · 2007–2010", "Provisioning and After-sales Manager · Auna Grandes Clientes · 2003–2007", "Customer Service Manager · Vía Digital · 1998–2003"];
+const EDU = [["Intensive Program in Power BI and Snowflake", "2026"], ["Master's in AI and Innovation", "Founderz · 2025"], ["Master's in Algorithmic Trading", "Traders Business School · 2025"], ["Executive Master", "Vaughan English School · 2013–2014"], ["Master's in Business Administration for Talent", "IE Business School (Instituto de Empresa) · 2007–2008"], ["Executive MBA", "Centro de Estudios Financieros (CEF) · 2003–2004"], ["Diploma in Computer Science", "Escuela de Sistemas Informáticos (ESI) · 1999–2002"], ["Higher Technical Diploma in Electronics", "Salesianos · 1989–1994"]];
+const ENT = [["Viaja por libre · co-founder", "2012 – present. Digital travel media, content and SEO; best travel blog in 2019."], ["Cargacar · founder", "2015 – 2022. Electric vehicle charger installation."], ["Santamania", "2012 – 2018. Boutique distillery: brand strategy and launch."], ["AI apps and vibe coding", "2026. Eleven product, data, IoT and consumer projects, detailed below."]];
+const TOOLS = [["Marketing and acquisition", ["SEO", "SEM", "Google Ads", "Meta Ads", "CM360", "Paid media", "Affiliates", "Lead generation", "CPA and ROAS"]], ["Data and analytics", ["GA4", "Tag Manager", "Looker Studio", "Power BI", "Snowflake", "SQL", "Conversion analytics"]], ["CRM and MarTech", ["Salesforce Marketing Cloud", "Connectif", "Customer journeys", "Lead nurturing", "Personalisation"]], ["Product and eCommerce", ["CRO", "UX/UI", "WordPress", "Shopify", "Ticketing", "Checkout", "Omnichannel"]], ["Design and content", ["Adobe Creative Cloud", "Adobe Experience Manager", "Figma", "Canva"]], ["Generative AI", ["OpenAI", "Claude", "Gemini", "Microsoft Copilot", "ElevenLabs"]], ["Development and platforms", ["GitHub", "Firebase", "Docker", "Node.js", "React", "Kotlin", "Python"]], ["Project management", ["Jira", "Monday.com", "Asana"]]];
+document.getElementById("str").innerHTML = STR.map(([i, c, t, d]) => `<div class="card"><span class="ico" style="--c:${c}"><i data-lucide="${i}"></i></span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join("");
+document.getElementById("jobs").innerHTML = JOBS.map(j => `<article class="card job"><div><div class="when">${esc(j.when)}</div><div class="co">${esc(j.co)}</div></div><div><h3>${esc(j.role)}</h3><p class="sum">${esc(j.sum)}</p>${j.keys ? `<div class="keys">${j.keys.map(k => `<span class="chip">${esc(k)}</span>`).join("")}</div>` : ""}<details class="more"><summary>Responsibilities and achievements</summary><ul>${j.pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details></div></article>`).join("")
+  + `<article class="card job"><div><div class="when">1998 – 2010</div><div class="co">Earlier career</div></div><div class="prev">${PREV.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div></article>`;
+document.getElementById("edu").innerHTML = EDU.map(([t, d]) => `<li>${esc(t)}<span>${esc(d)}</span></li>`).join("");
+document.getElementById("ent").innerHTML = ENT.map(([t, d]) => `<li>${esc(t)}<span>${esc(d)}</span></li>`).join("");
+document.getElementById("tools").innerHTML = TOOLS.map(([t, xs]) => `<div style="display:block"><h4>${esc(t)}</h4><div>${xs.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div></div>`).join("");
+document.getElementById("ai").innerHTML = ai.map(tile).join("");
+document.getElementById("prac").innerHTML = prac.map(tile).join("");
+const SOFT = [
+  ["users", "#60A5FA", "Collaborative", "I enjoy working as a team and building with others; the best results come from bringing perspectives together."],
+  ["graduation-cap", "#A78BFA", "I love teaching and training", "I enjoy sharing what I know and helping others become more autonomous, including with AI."],
+  ["sprout", "#A3E635", "Growing teams", "My goal is for every person on the team to grow, take on challenges and go further than they expected."],
+  ["handshake", "#2DD4BF", "Close to clients and other areas", "I work hand in hand with clients, business, product, IT and finance; listening to everyone speeds up decisions."],
+  ["lightbulb", "#FBBF24", "Curiosity and drive", "I keep up with the latest technology and test it for real: that is why I build my own projects."],
+  ["heart-handshake", "#FB7185", "Values first", "Transparency, commitment and respect with teams, clients and vendors."],
+];
+document.getElementById("soft").innerHTML = SOFT.map(tile).join("");
+document.getElementById("met").innerHTML = met.map(tile).join("");
+document.getElementById("route").innerHTML = route.map((r, i) => `<div class="stop${i === 3 ? " on" : ""}"><i>${i + 1}</i><b>${r[0]}</b><span>${r[1]}</span></div>`).join("");
+
+const list = document.getElementById("plist");
+const fil = document.getElementById("filters");
+let cur = "all";
+const render = () => {
+  list.innerHTML = P.filter(p => cur === "all" || p.area === cur).map(card).join("");
+  fil.innerHTML = AREAS.map(([k, t]) => `<button type="button" data-k="${k}" aria-pressed="${k === cur}">${t} (${k === "all" ? P.length : P.filter(p => p.area === k).length})</button>`).join("");
+  if (window.lucide) lucide.createIcons();
+};
+fil.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.k; render(); });
+render();
+
+const burger = document.getElementById("burger"), mnav = document.getElementById("mnav");
+const setMenu = open => { burger.setAttribute("aria-expanded", open); burger.setAttribute("aria-label", open ? "Close menu" : "Open menu"); mnav.hidden = !open; };
+burger.addEventListener("click", () => setMenu(mnav.hidden));
+mnav.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !mnav.hidden) { setMenu(false); burger.focus(); } });
+const links = [];
+if (CONTACT.email) links.push(`<a class="btn pri" href="mailto:${esc(CONTACT.email)}"><span>${esc(CONTACT.email)}</span><span>↗</span></a>`);
+if (CONTACT.linkedin) links.push(`<a class="btn pri" href="${esc(CONTACT.linkedin)}" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>`);
+links.push(`<a class="btn" href="https://www.viajaporlibre.com/" target="_blank" rel="noopener"><span>Visit Viaja por libre</span><span>↗</span></a>`);
+links.push(`<a class="btn" href="https://splitguasa.app/" target="_blank" rel="noopener"><span>Try SplitGuasa</span><span>↗</span></a>`);
+links.push(`<a class="btn" href="https://jjblanquer-netizen.github.io/puraguasa/" target="_blank" rel="noopener"><span>Play PuraGuasa</span><span>↗</span></a>`);
+document.getElementById("links").innerHTML = links.join("");
+if (window.lucide) lucide.createIcons();
+}
+</script>
+</body>
+</html>

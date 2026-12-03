@@ -9,6 +9,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0B1523">
+<link rel="alternate" hreflang="es" href="https://jjblanquer-netizen.github.io/proyectos/">
+<link rel="alternate" hreflang="en" href="https://jjblanquer-netizen.github.io/proyectos/en/">
 <meta name="description" content="Javier Blanquer, CMO y Head of Digital en Madrid: más de 20 años en marketing, MarTech, eCommerce, CRM y datos en El Corte Inglés, IFEMA MADRID y Vodafone, y once proyectos construidos con IA.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -54,6 +56,8 @@ img{max-width:100%;display:block}
 .nav nav{display:flex;gap:4px;overflow-x:auto}
 .nav nav a{color:var(--ink2);text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap;font-size:15px}
 .nav nav a:hover{background:var(--surface);color:var(--ink)}
+.nav nav a.lang{border:1px solid var(--border);font-weight:700;font-size:13px;padding:6px 10px;margin-left:6px;align-self:center}
+.mlang{font-size:12px;font-weight:700;color:var(--muted);border:1px solid var(--border);border-radius:6px;padding:2px 6px;margin-left:8px;vertical-align:middle}
 .burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
 .burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .18s,opacity .18s}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -66,7 +70,7 @@ img{max-width:100%;display:block}
 @media(max-width:700px){.nav nav:not(.mnav){display:none}.burger{display:flex}.navcta{display:none}}
 @media(min-width:701px){.mnav{display:none!important}}
 </style>
-<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a><button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button></div><nav class="mnav" id="mnav" aria-label="Menú" hidden><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a><a class="btn pri" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
+<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a><a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a></nav><a class="btn pri navcta" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn</a><button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button></div><nav class="mnav" id="mnav" aria-label="Menú" hidden><a href="#perfil">Perfil</a><a href="#cv">CV</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a><a href="en/" hreflang="en" lang="en">English <span class="mlang">EN</span></a><a class="btn pri" href="https://www.linkedin.com/in/jjblanquer/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
 
 <style>
 .navcta{min-height:40px;padding:0 14px;font-size:14px}
