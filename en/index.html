@@ -74,7 +74,9 @@ img{max-width:100%;display:block}
 
 <style>
 .navcta{min-height:40px;padding:0 14px;font-size:14px}
-.hero{padding-bottom:0}
+.idn{display:flex;align-items:center;gap:clamp(16px,2.4vw,28px);margin-top:10px}
+.me{width:clamp(76px,9vw,120px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--surface);box-shadow:0 0 0 2px var(--accent)}
+.idn h1{margin-top:0}
 .hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;margin-top:6px}
 .hero .who{color:var(--muted);font-weight:500}
 .hero .role{font-size:clamp(18px,2vw,22px);font-weight:600;color:var(--accent);margin-top:12px}
@@ -101,7 +103,7 @@ img{max-width:100%;display:block}
   <div class="top">
     <div>
       <p class="who">Madrid · Marketing, eCommerce, data and AI</p>
-      <h1>Javier Blanquer</h1>
+      <div class="idn"><img class="me" src="../img/javier.webp" alt="Photo of Javier Blanquer" width="320" height="320"><h1>Javier Blanquer</h1></div>
       <p class="role">CMO · Digital · Growth &amp; Performance · MarTech, eCommerce and Customer Experience</p>
       <p class="lead">20+ years in marketing, 15 of them leading strategy, media, eCommerce, CRM and data at El Corte Inglés, IFEMA MADRID and Vodafone. As a hybrid, cross-functional profile, I am able to bridge business and technology. I lead teams, projects and business with a focus on sales, ROI, ROAS and digital transformation, and I also build digital products with AI.</p>
       <div class="cta"><a class="btn pri" href="#cv">View my CV</a><a class="btn" href="#proyectos">See my AI projects</a></div>
@@ -112,11 +114,6 @@ img{max-width:100%;display:block}
       <div style="--c:#FBBF24"><strong>€6M</strong><span>annual budget at Vodafone</span></div>
       <div style="--c:#A78BFA"><strong>11</strong><span>projects built with AI in 2026</span></div>
     </div>
-  </div>
-  <div class="stage" aria-label="Screenshots of BiciGuasa, MoneyGuasa and RadioGuasa">
-    <img class="s1" src="../img/bici_ruta.webp" alt="BiciGuasa: 3D route with power, speed and gradient" width="1300" height="818">
-    <img class="s2" src="../img/money_home.webp" alt="MoneyGuasa: home with indices and stocks" width="420" height="821">
-    <img class="s3" src="../img/radio.webp" alt="RadioGuasa: recent and favourite stations" width="420" height="821">
   </div>
 </div></section>
 <div class="logos"><div class="wrap"><small>Experience at</small><b>El Corte Inglés</b><b>IFEMA MADRID</b><b>Vodafone</b><b>ONO</b><b>Auna</b><b>Vía Digital</b></div></div>
