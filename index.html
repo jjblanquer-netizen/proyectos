@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Javier · Proyectos</title>
-<meta name="description" content="Javier, Senior MarTech & Marketing Leader: once proyectos digitales construidos en 2026 con IA, de herramientas de marketing a apps Android y hardware.">
+<title>Javier Blanquer · Proyectos</title>
+<meta name="description" content="Javier Blanquer, Senior MarTech & Marketing Leader: once proyectos digitales construidos en 2026 con IA, de herramientas de marketing a apps Android y hardware.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -49,9 +49,9 @@ img{max-width:100%;display:block}
 .nav nav{display:flex;gap:4px;overflow-x:auto}
 .nav nav a{color:var(--ink2);text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap;font-size:15px}
 .nav nav a:hover{background:var(--surface);color:var(--ink)}
-@media(max-width:700px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.nav nav{width:100%;margin:0 -12px}}
+@media(max-width:700px){.nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.nav nav{width:100%;margin:0 -10px;flex-wrap:wrap;gap:0}.nav nav a{padding:8px 10px;font-size:14px}}
 </style>
-<header class="nav"><div class="wrap"><b>Javier</b><nav aria-label="Secciones"><a href="#sobre-mi">Sobre mí</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#metodo">Cómo trabajo</a><a href="#contacto">Contacto</a></nav></div></header>
+<header class="nav"><div class="wrap"><b>Javier Blanquer</b><nav aria-label="Secciones"><a href="#sobre-mi">Sobre mí</a><a href="#ia">IA</a><a href="#proyectos">Proyectos</a><a href="#metodo">Cómo trabajo</a><a href="#contacto">Contacto</a></nav></div></header>
 
 <style>
 .hero{padding-bottom:0}
@@ -74,9 +74,9 @@ img{max-width:100%;display:block}
 <section class="band hero" id="inicio"><div class="wrap">
   <div class="top">
     <div>
-      <p class="who">Javier · Senior MarTech &amp; Marketing Leader</p>
+      <p class="who">Javier Blanquer · Senior MarTech &amp; Marketing Leader</p>
       <h1>Marketing que construye.</h1>
-      <p class="lead">Más de 15 años liderando marketing, CRM y analítica en Vodafone, ONO, Vía Digital e IFEMA. En 2026 he diseñado y construido once proyectos reales con la IA como copiloto: de herramientas de marketing a apps Android, juegos y hardware.</p>
+      <p class="lead">Más de 20 años en marketing, 15 de ellos liderando estrategias en Vodafone, ONO, Vía Digital e IFEMA. En 2026 he diseñado y construido once proyectos reales con la IA como copiloto: de herramientas de marketing a apps Android, juegos y hardware.</p>
       <div class="cta"><a class="btn pri" href="#proyectos">Ver los proyectos</a><a class="btn" href="#ia">Cómo trabajo con IA</a></div>
     </div>
     <div class="figs">
@@ -250,13 +250,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <div><h2>¿Hablamos?</h2><p class="lead">Puedo enseñarte cualquiera de estos proyectos funcionando en una entrevista.</p></div>
   <div class="links" id="links"></div>
 </div></section>
-<footer><div class="wrap"><span>Javier · Senior MarTech &amp; Marketing Leader</span><span>Marketing · Datos · IA aplicada · Producto digital</span></div></footer>
+<footer><div class="wrap"><span>Javier Blanquer · Senior MarTech &amp; Marketing Leader</span><span>Marketing · Datos · IA aplicada · Producto digital</span></div></footer>
 
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
 {
 // Datos de contacto: rellena para que aparezcan en la sección final.
-const CONTACT = { email: "jjblanquer@gmail.com", linkedin: "https://www.linkedin.com/in/jjblanquer/" };
+const CONTACT = { email: "", linkedin: "https://www.linkedin.com/in/jjblanquer/" };
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const tile = ([icon, c, t, d]) => `<div class="card tile"><div class="hd"><span class="ico" style="--c:${c}"><i data-lucide="${icon}"></i></span><h3>${esc(t)}</h3></div><p>${esc(d)}</p></div>`;
@@ -376,7 +376,8 @@ render();
 
 const links = [];
 if (CONTACT.email) links.push(`<a class="btn pri" href="mailto:${esc(CONTACT.email)}"><span>${esc(CONTACT.email)}</span><span>↗</span></a>`);
-if (CONTACT.linkedin) links.push(`<a class="btn" href="${esc(CONTACT.linkedin)}" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>`);
+if (CONTACT.linkedin) links.push(`<a class="btn pri" href="${esc(CONTACT.linkedin)}" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>`);
+links.push(`<a class="btn" href="https://www.viajaporlibre.com/" target="_blank" rel="noopener"><span>Visitar viajaPorLibre.com</span><span>↗</span></a>`);
 links.push(`<a class="btn" href="https://splitguasa.app/" target="_blank" rel="noopener"><span>Probar SplitGuasa</span><span>↗</span></a>`);
 links.push(`<a class="btn" href="https://jjblanquer-netizen.github.io/puraguasa/" target="_blank" rel="noopener"><span>Jugar a PuraGuasa</span><span>↗</span></a>`);
 document.getElementById("links").innerHTML = links.join("");
