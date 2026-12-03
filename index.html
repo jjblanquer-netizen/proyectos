@@ -255,7 +255,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <script>
 {
 // Datos de contacto: rellena para que aparezcan en la sección final.
-const CONTACT = { email: "", linkedin: "" };
+const CONTACT = { email: "jjblanquer@gmail.com", linkedin: "https://www.linkedin.com/in/jjblanquer/" };
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const tile = ([icon, c, t, d]) => `<div class="card tile"><div class="hd"><span class="ico" style="--c:${c}"><i data-lucide="${icon}"></i></span><h3>${esc(t)}</h3></div><p>${esc(d)}</p></div>`;
